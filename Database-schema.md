@@ -1,4 +1,5 @@
 The following schema is generated using the Entity Framework.
+<br>
 Apply with update-database.
 
-[img](https://i.imgur.com/1mngbBM.png)
+![Schema](https://i.imgur.com/1mngbBM.png "AWS Deployment Architecture")
