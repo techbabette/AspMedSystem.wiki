@@ -1,5 +1,7 @@
 The following is a list of exposed endpoints with short descriptions, they can also be found at `localhost:<port>/swagger` when running locally.
 
+The expected request formats can be found on the swagger page.
+
 ### Initial
 GET /api/initial
 <br>
@@ -220,4 +222,44 @@ PUT /api/treatments/{id}
 Used for updating treatments
 <br>
 DELETE /api/treatments/{id}
+<br>
 Used for deleting treatments
+<br>
+
+### Prescriptions
+GET /api/prescriptions
+<br>
+Used for searching prescriptions
+<br>
+GET api/prescriptions/me/prescribee
+<br>
+Used for searching prescriptions where the current user is the prescribee
+<br>
+GET api/prescriptions/me/prescriber
+<br>
+Used for searching prescriptions where the current user is the prescriber
+<br>
+GET api/prescriptions/{id}
+<br>
+Used for showing prescriptions
+<br>
+<br>
+GET api/prescriptions/me/prescribee/{id}
+<br>
+Used for showing prescriptions where the current user is the prescribee
+<br>
+GET api/prescriptions/me/prescriber/{id}
+<br>
+Used for showing prescriptions where the current user is the prescriber
+<br>
+POST api/prescriptions
+<br>
+Used for creating prescriptions (prescribing treatments)
+<br>
+PUT api/prescriptions/{id}
+<br>
+Used for updating prescriptions
+<br>
+DELETE /api/prescriptions/{id}
+<br>
+Used for stopping prescriptions (sets the EndsAt property)
