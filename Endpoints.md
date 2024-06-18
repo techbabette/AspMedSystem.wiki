@@ -164,5 +164,39 @@ DELETE /api/examinations/{id}
 Used for unscheduling an examination
 <br>
 
- 
-
+### Reports
+GET /api/Reports
+<br>
+Used for searching reports
+<br>
+GET /api/reports/{id}
+<br>
+Used for showing reports
+<br>
+GET /api/reports/me/examinee
+<br>
+Used for searching reports where the current user is the examinee
+<br>
+GET /api/reports/me/examiner
+<br>
+Used for searching reports where the current user is the examiner
+<br>
+GET /api/reports/me/examinee/{id}
+<br>
+Used for showing reports where the current user is the examinee
+<br>
+GET /api/reports/me/examiner/{id}
+<br>
+Used for showing reports where the current user is the examiner
+<br>
+POST /api/reports
+<br>
+Used for creating reports
+<br>
+PUT /api/reports
+<br>
+Used for updating reports
+<br>
+DELETE /api/reports
+<br>
+Used for deleting reports
