@@ -1,4 +1,4 @@
-The following is a list of exposed endpoints with short descriptions, they can also be found at localhost:<port>/swagger when running locally.
+The following is a list of exposed endpoints with short descriptions, they can also be found at `localhost:<port>/swagger` when running locally.
 
 ### Initial
 GET /api/initial
@@ -200,3 +200,24 @@ Used for updating reports
 DELETE /api/reports
 <br>
 Used for deleting reports
+
+### Treatments
+<br>
+GET /api/treatments
+<br>
+Used for searching treatments
+<br>
+GET /api/treatments/{id}
+<br>
+Used for showing treatments
+<br>
+POST /api/treatments
+<br>
+Used for creating treatments
+<br>
+PUT /api/treatments/{id}
+<br>
+Used for updating treatments
+<br>
+DELETE /api/treatments/{id}
+Used for deleting treatments
