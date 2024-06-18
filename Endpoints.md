@@ -1,16 +1,16 @@
 The following is a list of exposed endpoints with short descriptions, they can also be found at localhost:<port>/swagger when running locally.
 
-### Initial:
+### Initial
 GET /api/initial
 <br>
 Initializes data
 
-### UseCases:
+### UseCases
 GET /api/usecases
 <br>
 Uses reflection to return all usecases made available by the system
 
-### AuditLogs:
+### AuditLogs
 GET /api/auditlogs
 <br>
 Used for searching audit logs
@@ -30,7 +30,7 @@ POST /api/auth/login
 Used for user authentication
 <br>
 
-### Groups:
+### Groups
 GET /api/groups 
 <br>
 Used for searching groups
@@ -93,9 +93,76 @@ DELETE /api/Users/{id}
 <br>
 Used for deleting users
 
+### Examiners
+<br>
+GET /api/examiners
+<br>
+Shows all users that can perform examinations
+<br>
+GET /api/examiners/{id}
+<br>
+Shows additional information about a user that can perform examinations.
+<br>
 
 ### Examination_terms
 GET /api/examination_terms
 <br>
 Used for searching examination terms
 <br>
+POST /api/examination_terms
+<br>
+Used for publishing examination terms
+<br>
+GET /api/examination_terms/{id}
+<br>
+Used for showing information about specific term
+<br>
+PUT /api/examination_terms/{id}
+<br>
+Used for updating examination terms
+<br>
+DELETE /api/examination_terms/{id}
+<br>
+Used for deleting examination terms
+<br>
+
+### Examinations
+GET /api/examinations
+<br>
+Used for searching all examinations
+<br>
+GET api/examinations/{id}
+<br>
+Used for showing any examination
+<br>
+GET api/examinations/me/examiner
+<br>
+Used for searching examinations where the current user is the examiner
+<br>
+GET api/examinations/me/examinee
+<br>
+Used for searching examinations where the current user is the examinee
+<br>
+GET api/examinations/me/examiner/{id}
+<br>
+Used for showing examinations where the current user is the examiner
+<br>
+GET api/examinations/me/examinee/{id}
+<br>
+Used for showing examinations where the current user is the examinee
+<br>
+POST /api/examinations
+<br>
+Used for scheduling an examination (occupying a term)
+<br>
+POST /api/examinations/{id}/performed
+<br>
+Used for marking an examination as performed
+<br>
+DELETE /api/examinations/{id}
+<br>
+Used for unscheduling an examination
+<br>
+
+ 
+
