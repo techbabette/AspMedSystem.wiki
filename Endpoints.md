@@ -175,6 +175,10 @@ GET /api/reports/{id}
 <br>
 Used for showing reports
 <br>
+GET /api/reports/{id}/pdf
+<br>
+Used for showing reports in PDF form
+<br>
 GET /api/reports/me/examinee
 <br>
 Used for searching reports where the current user is the examinee
