@@ -14,8 +14,8 @@ Every user can have permissions outside of their group and can also have their g
 
 There are five users after initialization, the following are their emails and the groups they belong to, they all have Admin123 as their passwords.
 
-registered@gmail.com / Registered
-scheduler@gmail.com / Scheduler
-doctor@gmail.com / Doctor (With an open examination term)
-thedoctor@gmail.com / Doctor (With prescribed treatments)
-admin@gmail.com / Admin
+* registered@gmail.com / Registered
+* scheduler@gmail.com / Scheduler
+* doctor@gmail.com / Doctor (With an open examination term)
+* thedoctor@gmail.com / Doctor (With prescribed treatments)
+* admin@gmail.com / Admin
