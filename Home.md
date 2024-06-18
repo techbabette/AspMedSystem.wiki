@@ -11,3 +11,11 @@ The system starts out with the following four groups after the initial data load
 * Admin, who's members can view all data, review audit logs and add or remove treatments.
 
 Every user can have permissions outside of their group and can also have their group permissions limited.
+
+There are five users after initialization, the following are their emails and the groups they belong to, they all have Admin123 as their passwords.
+
+registered@gmail.com / Registered
+scheduler@gmail.com / Scheduler
+doctor@gmail.com / Doctor (With an open examination term)
+thedoctor@gmail.com / Doctor (With prescribed treatments)
+admin@gmail.com / Admin
