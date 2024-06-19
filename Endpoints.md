@@ -1,5 +1,7 @@
 The following is a list of exposed endpoints with short descriptions, they can also be found at `localhost:<port>/swagger` when running locally.
 
+The swagger page allows for testing all endpoints, including ones that require authentication.
+
 The expected request formats can be found on the swagger page.
 
 ### Initial
