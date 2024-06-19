@@ -115,10 +115,6 @@ POST /api/examination_terms
 <br>
 Used for publishing examination terms
 <br>
-GET /api/examination_terms/{id}
-<br>
-Used for showing information about specific term
-<br>
 PUT /api/examination_terms/{id}
 <br>
 Used for updating examination terms
