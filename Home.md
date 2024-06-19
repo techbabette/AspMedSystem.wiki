@@ -16,6 +16,6 @@ There are five users after initialization, the following are their emails and th
 
 * registered@gmail.com / Registered
 * scheduler@gmail.com / Scheduler
-* doctor@gmail.com / Doctor (With an open examination term)
+* doctor@gmail.com / Doctor (With an unperformed examination)
 * thedoctor@gmail.com / Doctor (With prescribed treatments)
 * admin@gmail.com / Admin
